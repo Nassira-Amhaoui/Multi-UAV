@@ -1,5 +1,5 @@
-# Multi-UAV
 # Multi-UAV : étude de la coordination de drones par GNN
+> **Origine du code.** Ce code n’est pas le mien. C’est l’implémentation des auteurs de l’article *Cooperative Trajectory Design of Multiple UAV Base Stations with Heterogeneous Graph Neural Networks* (Zhang et al., IEEE TWC, 2023) : https://ieeexplore.ieee.org/document/9892688. Je l’utilise pour apprendre.
 Dépôt d’étude de **Nassira Amhaoui**, élève ingénieure en Télécommunications et Réseaux à l’ENSA d’Oujda.
 
 ## Objectif
