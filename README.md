@@ -30,13 +30,3 @@ Principales versions indiquées par les auteurs : Python 3.9, PyTorch 1.12.1, DG
 ```bash
 python run_exp1.py
 ```
-
-L’expérience complète est longue : plusieurs configurations, répétées avec trois graines aléatoires.
-
-## Mon avancement
-
-- [ ] Installer l’environnement
-- [ ] Comprendre la construction du graphe
-- [ ] Lancer une version réduite de l’expérience 1
-- [ ] Analyser les résultats
-Article : https://ieeexplore.ieee.org/document/9892688
